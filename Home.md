@@ -1,6 +1,6 @@
 Welcome to the Spring-webService wiki!
 
-Todo:
+To do:
 
 * [Run the project in IntelliJ](https://github.com/blindacai/Spring-webService/wiki/About-IntelliJ)
 * Set up connections to Oracle database
